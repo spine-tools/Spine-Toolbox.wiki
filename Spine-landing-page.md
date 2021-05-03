@@ -1,0 +1,24 @@
+A draft for our landing page at http://www.spine-model.org/
+
+### Home
+
+*  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is an open source software to manage data and workflows for modelling ([Documentation](https://spine-toolbox.readthedocs.io/en/latest/?badge=latest))
+*  [SpineOpt]((https://github.com/Spine-project/SpineOpt.jl)) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
+
+![](https://gitlab.vtt.fi/spine/toolbox/-/wikis/uploads/fbddbb4a6bf6ca11a3f231d0929a9bd0/image.png)
+
+**Modelling workflow tools** include 
+
+*  Spine Toolbox: a Python interface to manage the modelling workflow
+*  Spine Database API: a python API to access the SQL based Spine databases that use entity-attribute-value with classes and relationships
+*  Spine Items: plug-ins that provide tools needed in the workflow (import, export, scenario formation, etc.) Users can include their own tools and build new plug-ins.
+*  Spine Engine: separates the execution of workflows into separate entity that parallelizes execution and allows remote execution
+
+**Energy system modelling tools** include 
+
+*  SpineOpt.jl ...
+*  SpineInterface.jl ...
+*  SpinePeriods.jl ...
+
+
+Spine project (2017-2021), that has developed the original versions of all the software, has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement Nr. 774629.
