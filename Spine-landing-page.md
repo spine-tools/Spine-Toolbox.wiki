@@ -7,14 +7,14 @@ A draft for our landing page at http://www.spine-model.org/
 
 ![](https://gitlab.vtt.fi/spine/toolbox/-/wikis/uploads/fbddbb4a6bf6ca11a3f231d0929a9bd0/image.png)
 
-**Modelling workflow tools** include 
+**Modelling workflow packages** include 
 
-*  Spine Toolbox: a Python interface to manage the modelling workflow
-*  Spine Database API: a python API to access the SQL based Spine databases that use entity-attribute-value with classes and relationships
-*  Spine Items: plug-ins that provide tools needed in the workflow (import, export, scenario formation, etc.) Users can include their own tools and build new plug-ins.
-*  Spine Engine: separates the execution of workflows into separate entity that parallelizes execution and allows remote execution
+*  Spine Toolbox is a Python interface to manage the modelling workflow and the data
+*  Spine Database API is a python API to access the SQL based Spine databases that use entity-attribute-value with classes and relationships
+*  Spine Items provides the basic tools needed in the Spine Toolbox workflow (import, export, scenario formation, etc.) Users can include their own tools and build new plug-ins.
+*  Spine Engine separates the execution of workflows into separate entity that parallelizes execution and allows remote execution
 
-**Energy system modelling tools** include 
+**Energy system modelling packages** include 
 
 *  SpineOpt.jl is an energy systems model with diverse capabilities and substantial adaptability. It allows sector specific modelling inside a single model with a highly adaptable temporal and stochastic structure.
 *  SpineInterface.jl translates Spine Toolbox databases into Julia data structures for optimized access/interaction.
