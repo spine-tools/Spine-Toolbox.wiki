@@ -1,6 +1,6 @@
 A draft for our landing page at http://www.spine-model.org/
 
-### Home
+### Spine Tools
 
 *  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is an open source software to manage data and workflows for modelling ([Documentation](https://spine-toolbox.readthedocs.io/en/latest/?badge=latest))
 *  [SpineOpt](https://github.com/Spine-project/SpineOpt.jl) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
