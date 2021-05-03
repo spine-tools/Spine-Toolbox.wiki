@@ -16,9 +16,8 @@ A draft for our landing page at http://www.spine-model.org/
 
 **Energy system modelling tools** include 
 
-*  SpineOpt.jl ...
-*  SpineInterface.jl ...
-*  SpinePeriods.jl ...
-
+*  SpineOpt.jl is an energy systems model with diverse capabilities and substantial adaptability. It allows sector specific modelling inside a single model with a highly adaptable temporal and stochastic structure.
+*  SpineInterface.jl translates Spine Toolbox databases into Julia data structures for optimized access/interaction.
+*  SpinePeriods.jl selects representative periods for SpineOpt and other models.
 
 Spine project (2017-2021), that has developed the original versions of all the software, has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement Nr. 774629.
