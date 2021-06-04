@@ -19,7 +19,7 @@ A draft for our landing page at http://www.spine-model.org/
 
 5. Highly flexible temporal and stochastic structures
 
-6. Detailed modelling of different energy vectors including power flows, heat transfers, gas pipelines, and river systems
+6. Detailed modelling of different energy vectors including power flows, heat transfers, gas pipelines, river systems as well as energy conversion units
 
 
 
