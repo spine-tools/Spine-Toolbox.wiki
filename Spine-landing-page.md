@@ -3,9 +3,9 @@ A draft for our landing page at http://www.spine-model.org/
 ***
 
 
-*  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is an open source software to manage data and workflows for modelling ([Documentation](https://spine-toolbox.readthedocs.io/en/latest/?badge=latest))
-*  [SpineOpt](https://github.com/Spine-project/SpineOpt.jl) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
-*  [SpineInterface.jl](https://github.com/Spine-project/SpineInterface.jl) allows to rapidly build optimization models for the Julia JuMP environment using Spine Toolbox as the data and workflow management tool ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
+*  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is an open source software to manage data, scenarios and workflows for modelling and simulation ([Documentation](https://spine-toolbox.readthedocs.io/en/latest/?badge=latest)). You can have your local workflow, but work as a team through version control and SQL databases.
+*  [SpineOpt](https://github.com/Spine-project/SpineOpt.jl) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html)).
+*  [SpineInterface.jl](https://github.com/Spine-project/SpineInterface.jl) allows to rapidly build optimization models for the Julia JuMP environment using Spine Toolbox as the data, scenario and workflow management tool ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html)).
 
 **Spine capabilities**
 
@@ -29,10 +29,10 @@ A draft for our landing page at http://www.spine-model.org/
 
 
 
-*  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is a Python interface to manage the modelling workflow and the data
-*  [Spine Database API](https://github.com/Spine-project/Spine-Database-API) is a python API to access the SQL based Spine databases that use entity-attribute-value with classes and relationships
-*  [Spine Items](https://github.com/Spine-project/spine-items) provides the basic tools needed in the Spine Toolbox workflow (import, export, scenario formation, etc.) Users can include their own tools and build new plug-ins.
-*  [Spine Engine](https://github.com/Spine-project/spine-engine) separates the execution of workflows into separate entity that parallelizes execution and allows remote execution
+*  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is a Python interface to manage data and modelling workflow and acts as a front-end to the other packages
+*  [Spine Database API](https://github.com/Spine-project/Spine-Database-API) is a python API for low-level access to the SQL based Spine databases that use entity-attribute-value with classes and relationships. It can be used to code more complex data manipulations and tool links.
+*  [Spine Items](https://github.com/Spine-project/spine-items) provides the basic tools needed in the Spine Toolbox workflow (import, export, scenario formation, etc). Users can include their own tools and build new plug-ins.
+*  [Spine Engine](https://github.com/Spine-project/spine-engine) separates the execution of workflows into separate entity that parallelizes execution and allows remote execution.
 
 **Energy system modelling packages** include 
 
