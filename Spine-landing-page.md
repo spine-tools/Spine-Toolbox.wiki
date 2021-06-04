@@ -7,9 +7,27 @@ A draft for our landing page at http://www.spine-model.org/
 *  [SpineOpt](https://github.com/Spine-project/SpineOpt.jl) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
 *  [SpineInterface.jl](https://github.com/Spine-project/SpineInterface.jl) allows to rapidly build optimization models for the Julia JuMP environment using Spine Toolbox as the data and workflow management tool ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html))
 
-![](images/Spine_capabilities.png)
+**Spine capabilities**
+
+1. Maintain repeatable workflows to supply data to different modelling tools
+
+2. Tools to transform data, data structures, and data formats
+
+3. Create scenarios from alternative values and parallelize the execution
+
+4. Include operational detail in investment planning
+
+5. Highly flexible temporal and stochastic structures
+
+6. Detailed modelling of different energy vectors including power flows, heat transfers, gas pipelines, and river systems
+
+
 
 **Modelling workflow packages** include 
+
+
+
+
 
 *  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is a Python interface to manage the modelling workflow and the data
 *  [Spine Database API](https://github.com/Spine-project/Spine-Database-API) is a python API to access the SQL based Spine databases that use entity-attribute-value with classes and relationships
