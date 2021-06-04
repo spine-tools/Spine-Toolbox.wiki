@@ -5,7 +5,7 @@ A draft for our landing page at http://www.spine-model.org/
 
 *  [Spine Toolbox](https://github.com/Spine-project/Spine-Toolbox) is an open source software to manage data, scenarios and workflows for modelling and simulation ([Documentation](https://spine-toolbox.readthedocs.io/en/latest/?badge=latest)). You can have your local workflow, but work as a team through version control and SQL databases.
 *  [SpineOpt](https://github.com/Spine-project/SpineOpt.jl) is a Julia-based open source energy system modelling framework capable of planning and scheduling energy and power systems with high level of temporal, spatial and technological adaptability ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html)).
-*  [SpineInterface.jl](https://github.com/Spine-project/SpineInterface.jl) allows to rapidly build optimization models for the Julia JuMP environment using Spine Toolbox as the data, scenario and workflow management tool ([Documentation](https://spine-project.github.io/SpineOpt.jl/latest/index.html)).
+*  [SpineInterface.jl](https://github.com/Spine-project/SpineInterface.jl) allows to rapidly build optimization models for the Julia JuMP environment using Spine Toolbox as the data, scenario and workflow management tool ([Documentation](https://spine-project.github.io/SpineInterface.jl/latest/index.html)).
 
 **Spine capabilities**
 
